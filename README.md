@@ -1,3 +1,5 @@
+
+
 # Decentralized Finance
 
 DeFi is a complicated subject to learn with a steep learning curve and an incredibly fast pace of innovation. At the same time, it is much more risky than traditional finance as there are both financial risks, legal risks, as well as blockchain-specific risks to take into account. When you read the documentation of DeFi projects (you should!), you will usually encounter a disclaimer somewhere in the beginning saying that users “*should do their own research (DYOR) and be aware of the risks*”. While true, it glosses over another truth: it is difficult to find high-quality information which describes coherently what those risks are exactly.
@@ -50,7 +52,7 @@ In general:
 
 We use [LyX](https://www.lyx.org/), a cross-platform document editor which transpiles to TeX, the final result is created automatically using XeTeX. You don't actually need to have a functioning LaTeX set-up on your computer to make edits. Once you have downloaded the github files, open up any of the relevant chapters in the /src directory in LyX and you can start editing.
 
-### Commiting
+### Committing
 
 * All commits are welcome, even if they are minor ;)
 * If you are unfamiliar with Github, you can email me contributions to the email below.
